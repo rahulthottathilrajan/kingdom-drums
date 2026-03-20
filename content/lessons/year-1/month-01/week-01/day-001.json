@@ -1,0 +1,469 @@
+{
+  "version": "1.0",
+  "meta": {
+    "globalDayNumber": 1,
+    "year": 1,
+    "month": 1,
+    "week": 1,
+    "day": 1,
+    "title": "Your First Beat: Welcome to the Drums",
+    "description": "Welcome to Kingdom Drums! Today we learn how to hold the sticks, understand the drum kit, and play our very first beat. Every journey of a thousand miles begins with a single step — and every great drummer started right here.",
+    "difficulty": 1,
+    "prerequisites": [],
+    "tags": ["grip", "first_beat", "quarter_notes", "beginner", "gospel"]
+  },
+  "blocks": [
+    {
+      "blockNumber": 1,
+      "blockType": "warmup",
+      "title": "Getting Started: How to Hold Your Sticks",
+      "durationMinutes": 15,
+      "exercises": [
+        {
+          "id": "b1-ex1",
+          "title": "The Matched Grip",
+          "instructions": "Hold the stick between your thumb and index finger about 1/3 from the butt end. Wrap your remaining fingers around the stick naturally. Both hands mirror each other — this is called **matched grip**.\n\nPractice picking up and putting down the sticks until the grip feels natural.",
+          "durationSeconds": 180,
+          "notation": {
+            "timeSignature": "4/4",
+            "tempo": 60,
+            "measures": []
+          },
+          "targetBpmRange": [0, 0],
+          "tips": [
+            "Don't grip too tight — imagine holding a bird: firm enough it won't fly away, gentle enough you won't hurt it",
+            "The fulcrum point (thumb + index) is where all the control comes from",
+            "Relax your shoulders and arms"
+          ],
+          "exerciseType": "warmup"
+        },
+        {
+          "id": "b1-ex2",
+          "title": "First Taps: Single Strokes on a Practice Pad",
+          "instructions": "With your matched grip, tap the practice pad (or snare drum) alternating hands: **Right, Left, Right, Left**. Keep each tap even in volume and spacing.\n\nStart very slow. Focus on the stick bouncing back up to the same height each time.",
+          "durationSeconds": 240,
+          "notation": {
+            "timeSignature": "4/4",
+            "tempo": 60,
+            "measures": [
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              },
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sticking": "RLRL RLRL",
+          "targetBpmRange": [40, 80],
+          "tips": [
+            "Count out loud: 1, 2, 3, 4",
+            "Each number = one tap",
+            "Right hand on odd numbers (1, 3), Left hand on even numbers (2, 4)"
+          ],
+          "exerciseType": "singles",
+          "rudimentName": "Single Stroke Roll",
+          "rudimentNumber": 1
+        },
+        {
+          "id": "b1-ex3",
+          "title": "Quarter Note Pulse",
+          "instructions": "Now add a count. Say **\"1, 2, 3, 4\"** out loud while tapping. Each number gets one tap. This is called a **quarter note** — it gets one beat.\n\nRepeat this 4-bar pattern until it feels steady.",
+          "durationSeconds": 180,
+          "notation": {
+            "timeSignature": "4/4",
+            "tempo": 60,
+            "measures": [
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              },
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              },
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              },
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "R", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "sticking": "L", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "sticking": "RLRL RLRL RLRL RLRL",
+          "targetBpmRange": [50, 80],
+          "tips": [
+            "Counting out loud is crucial — it builds your internal clock",
+            "Try to make every tap sound exactly the same"
+          ],
+          "exerciseType": "singles",
+          "rudimentName": "Single Stroke Roll",
+          "rudimentNumber": 1
+        }
+      ]
+    },
+    {
+      "blockNumber": 2,
+      "blockType": "technique",
+      "title": "Reading Music: The Staff and Quarter Notes",
+      "durationMinutes": 15,
+      "conceptIntro": {
+        "title": "Understanding Drum Notation",
+        "explanation": "Drum music is written on a **5-line staff** with a special percussion clef (two vertical lines).\n\nUnlike melodic instruments, each line and space represents a **different drum or cymbal** rather than a pitch.\n\nToday we'll learn the most basic note: the **quarter note**. It looks like a filled-in circle (called the notehead) with a stem going up or down.\n\n**Quarter Note = 1 Beat**\n\nIn 4/4 time (the most common time signature), there are 4 beats per measure. So 4 quarter notes fill one complete measure.\n\nThe numbers at the beginning (**4/4**) tell you:\n- Top 4: Four beats per measure\n- Bottom 4: A quarter note gets one beat",
+        "diagramType": "kit_setup"
+      },
+      "exercises": [
+        {
+          "id": "b2-ex1",
+          "title": "Reading Quarter Notes",
+          "instructions": "Look at the notation below. Each filled notehead on the middle line represents a **snare drum** hit. There are 4 quarter notes per measure.\n\nTap along while counting: **1, 2, 3, 4**.",
+          "durationSeconds": 180,
+          "notation": {
+            "timeSignature": "4/4",
+            "tempo": 60,
+            "measures": [
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              },
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "targetBpmRange": [50, 70],
+          "tips": [
+            "Click on each note in the notation to hear how it sounds!",
+            "The vertical lines between groups of notes are called bar lines — they separate measures"
+          ],
+          "exerciseType": "reading",
+          "conceptFocus": "Quarter notes and basic notation reading"
+        },
+        {
+          "id": "b2-ex2",
+          "title": "Quarter Notes with Rests",
+          "instructions": "A **quarter rest** looks like a zigzag symbol. It means **silence for one beat** — lift your stick and don't play.\n\nIn this exercise, beats 1 and 3 are hits, beats 2 and 4 are rests (silence). Count all 4 beats but only tap on 1 and 3.",
+          "durationSeconds": 240,
+          "notation": {
+            "timeSignature": "4/4",
+            "tempo": 60,
+            "measures": [
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "isRest": true },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "isRest": true }
+                    ]
+                  }
+                ]
+              },
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "isRest": true },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "isRest": true }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "targetBpmRange": [50, 70],
+          "tips": [
+            "Rests are just as important as notes — they create space in music",
+            "Keep counting through the rests: say the number but don't hit"
+          ],
+          "exerciseType": "reading",
+          "conceptFocus": "Quarter rests and the importance of silence"
+        }
+      ]
+    },
+    {
+      "blockNumber": 3,
+      "blockType": "style",
+      "title": "Your First Beat: Simple Rock/Pop Pattern",
+      "durationMinutes": 15,
+      "style": "rock",
+      "styleContext": "The basic rock beat is the foundation of almost all popular music — including gospel, worship, pop, and rock. Once you can play this pattern, you can play along to thousands of songs. We start here because this pattern teaches you the essential coordination between your hands and feet.",
+      "exercises": [
+        {
+          "id": "b3-ex1",
+          "title": "Bass Drum on 1 and 3",
+          "instructions": "Before we combine everything, let's learn the **bass drum** (kick) part. Press the bass drum pedal on beats **1** and **3**.\n\nThe bass drum note sits on the bottom space of the staff (below the middle line).",
+          "durationSeconds": 180,
+          "notation": {
+            "timeSignature": "4/4",
+            "tempo": 60,
+            "measures": [
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/4"], "duration": "q", "isRest": true },
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/4"], "duration": "q", "isRest": true }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "targetBpmRange": [50, 70],
+          "tips": [
+            "Use the ball of your foot on the pedal, heel slightly raised",
+            "Let the beater bounce back after hitting — don't bury it into the head"
+          ],
+          "exerciseType": "groove",
+          "style": "rock"
+        },
+        {
+          "id": "b3-ex2",
+          "title": "Snare on 2 and 4 (The Backbeat)",
+          "instructions": "The **backbeat** is the snare drum on beats **2** and **4**. This is the heartbeat of popular music.\n\nIn gospel and worship music, the backbeat is what makes people clap along!",
+          "durationSeconds": 180,
+          "notation": {
+            "timeSignature": "4/4",
+            "tempo": 60,
+            "measures": [
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/5"], "duration": "q", "isRest": true },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/5"], "duration": "q", "isRest": true },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "targetBpmRange": [50, 70],
+          "tips": [
+            "Hit the center of the snare drum for the best sound",
+            "This is where the congregation claps — feel that pulse!"
+          ],
+          "exerciseType": "groove",
+          "style": "rock"
+        },
+        {
+          "id": "b3-ex3",
+          "title": "The Complete Basic Beat",
+          "instructions": "Now combine everything:\n- **Bass drum** on beats 1 & 3 (foot)\n- **Snare** on beats 2 & 4 (hands)\n\nThis is the most fundamental beat in music. Play it slow and steady.\n\nCongratulations — you're playing your first drum beat!",
+          "durationSeconds": 240,
+          "notation": {
+            "timeSignature": "4/4",
+            "tempo": 65,
+            "measures": [
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              },
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              },
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              },
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "targetBpmRange": [50, 80],
+          "tips": [
+            "If it's hard to coordinate, slow way down — even 40 BPM",
+            "Say 'KICK snare KICK snare' to help your brain coordinate",
+            "This beat works for thousands of worship songs!"
+          ],
+          "exerciseType": "groove",
+          "style": "rock"
+        }
+      ]
+    },
+    {
+      "blockNumber": 4,
+      "blockType": "play_along",
+      "title": "Play Along: Simple Worship Groove",
+      "durationMinutes": 15,
+      "backingTrack": {
+        "title": "Simple Worship in C (60 BPM)",
+        "audioPath": "backing-tracks/year-1/week-01/day-001-worship-60bpm.mp3",
+        "bpm": 60,
+        "timeSignature": "4/4",
+        "style": "gospel_contemporary",
+        "chartNotation": {
+          "timeSignature": "4/4",
+          "tempo": 60,
+          "measures": [
+            {
+              "voices": [
+                {
+                  "notes": [
+                    { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                    { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                    { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                    { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "exercises": [
+        {
+          "id": "b4-ex1",
+          "title": "Play Along with the Track",
+          "instructions": "Press play on the backing track and play your basic beat along with the music. Don't worry about being perfect — just feel the music and stay with it.\n\nThis is what it feels like to play with a band!",
+          "durationSeconds": 300,
+          "notation": {
+            "timeSignature": "4/4",
+            "tempo": 60,
+            "measures": [
+              {
+                "voices": [
+                  {
+                    "notes": [
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] },
+                      { "keys": ["c/4"], "duration": "q", "drumNames": ["Bass Drum"] },
+                      { "keys": ["c/5"], "duration": "q", "drumNames": ["Snare"] }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "targetBpmRange": [55, 65],
+          "tips": [
+            "Listen to the music more than you listen to yourself",
+            "If you get lost, stop, find beat 1, and jump back in",
+            "Playing with music is the whole point — enjoy this moment!"
+          ],
+          "exerciseType": "play_along",
+          "style": "gospel_contemporary"
+        }
+      ],
+      "practiceLogPrompt": "How did it feel to play your first beat? What was the hardest part — holding the sticks, coordinating hands and feet, or keeping steady time?"
+    }
+  ],
+  "devotional": {
+    "scripture": "Psalm 150:4-5",
+    "scriptureText": "Praise him with the timbrel and dance: praise him with stringed instruments and organs. Praise him upon the loud cymbals: praise him upon the high sounding cymbals.",
+    "reflection": "You are beginning a journey that God has placed in your heart. The very first instruments mentioned in the Bible were percussion — Jubal's family, Miriam's tambourine, David's dancing before the Lord. When you pick up your sticks, you join a lineage of worship that stretches back thousands of years.\n\nDon't be discouraged by how simple today's exercises seem. David was faithful with a sling before he was trusted with a kingdom. Be faithful with quarter notes, and God will entrust you with more.\n\nEvery professional gospel drummer you admire started exactly where you are today — Day 1, holding sticks for the first time. The difference between them and someone who quit is simply this: they showed up again tomorrow.",
+    "prayerPrompt": "Lord, thank You for placing this desire to play drums in my heart. Give me patience as I learn, discipline to practice daily, and a heart that always remembers this gift is for Your glory. Amen."
+  }
+}
